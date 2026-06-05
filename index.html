@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Человек-Снюс против всех</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <canvas id="game" width="960" height="540" tabindex="0" aria-label="Человек-Снюс против всех"></canvas>
+    <div class="hud" aria-hidden="true">
+      <div>
+        <span id="wave">KILLS 0</span>
+        <span id="score">0</span>
+        <span id="fps">FPS 0</span>
+      </div>
+      <div>
+        <span id="hp">HP 100</span>
+        <span id="crystal">PISTOL 42</span>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="menu-hud menu-hud-left" aria-hidden="true">
+        <span>KILLS</span>
+        <b>0</b>
+      </div>
+      <div class="menu-hud menu-hud-score" aria-hidden="true">
+        <b>0</b>
+      </div>
+      <div class="menu-hud menu-hud-hp" aria-hidden="true">
+        <span>HP</span>
+        <b>100</b>
+      </div>
+      <div class="menu-hud menu-hud-weapon" aria-hidden="true">
+        <span>PISTOL</span>
+        <b>42</b>
+      </div>
+      <section class="menu-panel" aria-label="Главное меню">
+        <h1>Человек-Снюс<br>против всех</h1>
+        <p>WASD - движение, стрелки или мышь - поворот,<br>Space или клик - удар/выстрел,<br>Оружие: 1-4 или колесо мыши.</p>
+        <strong class="menu-mission">НАЙДИ ВЕСЬ СНЮС</strong>
+        <button id="start">PLAY</button>
+        <div class="menu-actions" aria-hidden="true">
+          <span>OPTIONS</span>
+          <span>CONTROLS</span>
+          <span>EXIT</span>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
